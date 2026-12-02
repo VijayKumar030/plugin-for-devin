@@ -1,11 +1,11 @@
 {
-  "name": "aidlc-plugin",
+  "name": "devin-aidlc-plugin",
   "version": "1.0.0",
   "description": "AI-DLC workflow orchestration and specialist agents for Devin. Vendors the awslabs/aidlc-workflows engine source under aidlc-source/ and routes /aidlc, explicit agent, and intent-based requests.",
   "author": {
     "name": "VijayKumar030"
   },
-  "homepage": "https://github.com/VijayKumar030/devin-plugin",
+  "homepage": "https://github.com/VijayKumar030/devin-aidlc-plugin",
   "license": "MIT-0",
   "keywords": [
     "aidlc",
